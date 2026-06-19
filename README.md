@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kas MP - Ratu Jihan</title>
+<title>keuangan kelas</title>
 <style>
   body {
     background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
@@ -64,11 +65,11 @@
 <body>
 
 <div class="box">
-  <h1>💰 Kas MP Sultan</h1>
+  <h1>💰 keuangan kelas</h1>
 
   <div class="duit">
     <div>Total Kas Masuk</div>
-    <h2 id="totalDuit">Rp 0</h2>
+    <h2 id="totalDuit">Rp 16.570.000</h2>
     <small>Target: Rp 45.520.000</small>
   </div>
 
